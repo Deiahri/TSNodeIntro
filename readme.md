@@ -25,11 +25,23 @@ npm i -D tsc typescript ts-node nodemon
 - `ts-node`: Allows running TypeScript files directly without pre-compiling them.  
 - `nodemon`: Automatically restarts the application when file changes are detected, useful for development.  
 
-### Step 3: Initialize a TypeScript configuration file  
+### Step 3: Initialize a TypeScript configuration file 
+
+Note: You'll need typescript installed globally in order to use `tsc`.
+
+```bash
+npm i -g typescript
+```
+
+---
+
+This command generates a `tsconfig.json` file, which is used to configure TypeScript options for the project.  
+
 ```bash  
 tsc --init  
 ```  
-This command generates a `tsconfig.json` file, which is used to configure TypeScript options for the project.  
+
+
 
 ### Step 4: Create an entry file  
 Create a file named `index.ts` in the root of your project. Add the following code to it:  
